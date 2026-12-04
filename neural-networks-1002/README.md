@@ -50,10 +50,10 @@ Each notebook ends with key takeaways and exercises. The notebooks are saved **w
 ## Learning path
 
 ```
- Part 1 · Adapting and aligning       Part 2 · Representations and generation      Part 3 · Other architectures
- 01 RLHF, DPO, GRPO                   04 Autoencoders, VAEs, GANs, CLIP            08 Graph neural networks
+ Part 1 · Adapting and aligning       Part 2 · Representations and generative models Part 3 · Other architectures
+ 01 RLHF, DPO, GRPO                   04 Autoencoders, VAEs, GANs, CLIP              08 Graph neural networks
    ▼                                    ▼                                            ▼
- 02 Open models, LoRA, export         05 Diffusion models                          09 Scientific ML: PINNs, operators
+ 02 Open models, LoRA, export         05 Diffusion models                            09 Scientific ML: PINNs, operators
    ▼                                    ▼
  03 Efficient architectures, scale    06 Audio and video generation
                                         ▼

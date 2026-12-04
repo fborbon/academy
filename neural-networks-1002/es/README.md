@@ -49,10 +49,10 @@ Cada notebook acaba con ideas clave y ejercicios, y está guardado **con sus res
 ## Ruta de aprendizaje
 
 ```
- Parte 1 · Adaptar y alinear           Parte 2 · Representaciones y generación      Parte 3 · Otras arquitecturas
- 01 RLHF, DPO, GRPO                    04 Autoencoders, VAEs, GANs, CLIP            08 Redes neuronales de grafos
-   ▼                                     ▼                                            ▼
- 02 Modelos abiertos, LoRA, exportar   05 Modelos de difusión                        09 ML científico: PINN, operadores
+ Parte 1 · Adaptar y alinear           Parte 2 · Representaciones y modelos generativos Parte 3 · Otras arquitecturas
+ 01 RLHF, DPO, GRPO                    04 Autoencoders, VAEs, GANs, CLIP                08 Redes neuronales de grafos
+   ▼                                     ▼                                              ▼
+ 02 Modelos abiertos, LoRA, exportar   05 Modelos de difusión                           09 ML científico: PINN, operadores
    ▼                                     ▼
  03 Arquitecturas eficientes, escala   06 Generación de audio y vídeo
                                          ▼
