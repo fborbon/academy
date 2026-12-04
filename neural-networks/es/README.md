@@ -43,15 +43,15 @@ Cada notebook acaba con ideas clave y ejercicios, y está guardado **con sus res
 ## Ruta de aprendizaje
 
 ```
- Parte 1 · Fundamentos        Parte 2 · Arquitecturas clásicas                    Parte 3 · Transformers y LLM
- 01 Neurona                   05 CNN (imágenes)                                   09 Transformer
-   ▼                            ▼                                                   ▼
- 02 Red + retropropagación ─► 06 RNN (secuencias)                         ──►     10 GPT desde cero
-   ▼                            ▼                                                   ▼
- 03 Entrenar bien             07 Series temporales con redes neuronales           11 Segmentación, detección,
-   ▼                            ▼                                                    aprendizaje de métricas
- 04 Aprendizaje por refuerzo  08 NLP clásico: embeddings, seq2seq, atención
-    (recompensas)
+ Parte 1 · Fundamentos        Parte 2 · Arquitecturas clásicas      Parte 3 · Aplicaciones avanzadas con NN
+ 01 Neurona                   05 CNN (imágenes)                     07 Series temporales con redes neuronales
+   ▼                            ▼                                     ▼
+ 02 Red + retropropagación ─► 06 RNN (secuencias)          ──►      09 Transformer
+   ▼                            ▼                                     ▼
+ 03 Entrenar bien             08 NLP clásico: embeddings,           10 GPT desde cero
+   ▼                             seq2seq, atención                    ▼
+ 04 Aprendizaje por refuerzo                                        11 Segmentación, detección,
+    (recompensas)                                                      aprendizaje de métricas
 
  Parte 4 · Proyecto final
  12 Caso real: inspección visual de defectos en una línea de producción

@@ -45,15 +45,15 @@ Each notebook ends with key takeaways and exercises. The notebooks are saved **w
 ## Learning path
 
 ```
- Part 1 · Foundations         Part 2 · Classic architectures                      Part 3 · Transformers and LLMs
- 01 Neuron                    05 CNNs (images)                                     09 Transformer
-   ▼                            ▼                                                    ▼
- 02 Network + Backprop  ──►   06 RNNs (sequences)                           ──►    10 GPT from scratch
-   ▼                            ▼                                                    ▼
- 03 Training well             07 Time series with neural networks                  11 Segmentation, detection,
-    (generalisation)            ▼                                                     metric learning
-   ▼                          08 Classic NLP: embeddings, seq2seq, attention
- 04 Reinforcement learning
+ Part 1 · Foundations         Part 2 · Classic architectures        Part 3 · Advanced applications with NN
+ 01 Neuron                    05 CNNs (images)                       07 Time series with neural networks
+   ▼                            ▼                                      ▼
+ 02 Network + Backprop  ──►   06 RNNs (sequences)           ──►      09 Transformer
+   ▼                            ▼                                      ▼
+ 03 Training well             08 Classic NLP: embeddings,            10 GPT from scratch
+    (generalisation)             seq2seq, attention                    ▼
+   ▼                                                                 11 Segmentation, detection,
+ 04 Reinforcement learning                                              metric learning
     (learning from rewards)
 ```
 
