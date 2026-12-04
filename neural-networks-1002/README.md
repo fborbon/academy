@@ -50,14 +50,14 @@ Each notebook ends with key takeaways and exercises. The notebooks are saved **w
 ## Learning path
 
 ```
- Part 1 · Adapting and aligning       Part 2 · Representations and generative models Part 3 · Other architectures
- 01 RLHF, DPO, GRPO                   04 Autoencoders, VAEs, GANs, CLIP              08 Graph neural networks
-   ▼                                    ▼                                            ▼
- 02 Open models, LoRA, export         05 Diffusion models                            09 Scientific ML: PINNs, operators
-   ▼                                    ▼
- 03 Efficient architectures, scale    06 Audio and video generation
-                                        ▼
-                                      07 Speech: ASR, TTS, voice cloning
+ Part 1 · Adapting and aligning       Part 2 · Other architectures         Part 3 · Representations and generative models
+ 01 RLHF, DPO, GRPO                   08 Graph neural networks             04 Autoencoders, VAEs, GANs, CLIP
+   ▼                                    ▼                                    ▼
+ 02 Open models, LoRA, export         09 Scientific ML: PINNs, operators   05 Diffusion models
+   ▼                                                                         ▼
+ 03 Efficient architectures, scale                                         06 Audio and video generation
+                                                                             ▼
+                                                                           07 Speech: ASR, TTS, voice cloning
 
  Part 4 · Reliable and responsible AI          Part 5 · Agents and applications    Part 6 · Capstone
  10 Interpretability and explainability        14 Agents and orchestration          16 Real use cases in wind energy
