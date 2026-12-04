@@ -59,7 +59,7 @@ Each notebook ends with key takeaways and exercises. The notebooks are saved **w
                                         ▼
                                       07 Speech: ASR, TTS, voice cloning
 
- Part 4 · Reliable and responsible AI          Part 5 · Systems and the horizon     Part 6 · Capstone
+ Part 4 · Reliable and responsible AI          Part 5 · Agents and applications    Part 6 · Capstone
  10 Interpretability and explainability        14 Agents and orchestration          16 Real use cases in wind energy
    ▼                                             ▼                                     (points back to 08, 09, 11)
  11 Uncertainty, calibration, robustness       15 Generalist models and AGI

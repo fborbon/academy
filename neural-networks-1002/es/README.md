@@ -58,7 +58,7 @@ Cada notebook acaba con ideas clave y ejercicios, y está guardado **con sus res
                                          ▼
                                        07 Voz: reconocimiento, síntesis, clonación
 
- Parte 4 · IA fiable y responsable             Parte 5 · Sistemas y horizonte       Parte 6 · Proyecto final
+ Parte 4 · IA fiable y responsable             Parte 5 · Agentes y aplicaciones    Parte 6 · Proyecto final
  10 Interpretabilidad y explicabilidad         14 Agentes y orquestación            16 Casos reales en energía eólica
    ▼                                             ▼
  11 Incertidumbre, calibración, robustez       15 Modelos generalistas y AGI
