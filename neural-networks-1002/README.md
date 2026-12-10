@@ -62,7 +62,7 @@ Each notebook ends with key takeaways and exercises. The notebooks are saved **w
  Part 4 · Reliable and responsible AI          Part 5 · Agents and the road to        Part 6 · Capstone
                                                Artificial General Intelligence
  10 Interpretability and explainability        14 Agents and orchestration            16 Real use cases in wind energy
-   ▼                                             ▼                                       (points back to 08, 09, 11)
+   ▼                                             ▼                                       (points back to 02, 04, 08, 09, 10, 11, 13)
  11 Uncertainty, calibration, robustness       15 Generalist models and AGI
    ▼
  12 Responsible AI: fairness, privacy, safety
@@ -70,7 +70,7 @@ Each notebook ends with key takeaways and exercises. The notebooks are saved **w
  13 Data-centric AI
 ```
 
-The parts are mostly independent: after the prerequisite course you can take Part 2, 3 or 4 in any order. Inside a part, go in order. Module 06 assumes 04 and 05, module 07 loosely assumes 06, module 12 assumes 10 and 11, and module 16 refers back to 08, 09 and 11.
+The parts are mostly independent: after the prerequisite course you can take Part 2, 3 or 4 in any order. Inside a part, go in order. Module 06 assumes 04 and 05, module 07 loosely assumes 06, module 12 assumes 10 and 11, and module 16 refers back to 02, 04, 08, 09, 10, 11 and 13.
 
 ## Data flow
 

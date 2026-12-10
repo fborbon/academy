@@ -57,7 +57,7 @@ Cada notebook acaba con ideas clave y ejercicios, y está guardado **con sus res
  12 Caso real: inspección visual de defectos en una línea de producción
 ```
 
-El módulo 04 solo necesita 01 a 03; el 07 necesita 03, 06 y 09; el 11 necesita 03 y 05; y el proyecto final usa sobre todo 03, 05 y 11, por lo que conviene hacerlo al final.
+El módulo 04 solo necesita 01 a 03; el 07 necesita 03 y 06, y además **el 09 como requisito previo** (su Transformer por parches usa la atención y el bloque codificador que se construyen en el 09, así que conviene hacer el 09 antes que el 07 o saltar las filas del Transformer por parches del 07 en una primera lectura); el 11 necesita 03 y 05; y el proyecto final usa sobre todo 03, 05 y 11, por lo que conviene hacerlo al final.
 
 ## Flujo de datos
 
@@ -124,7 +124,7 @@ Qué se descarga y cuándo (todo lo demás funciona sin red):
 | Notebook | Descarga | Tamaño | Notas |
 |---|---|---|---|
 | 07 | Datos de bicicletas de OpenML, en caché de scikit-learn | < 1 MB | requiere conexión una vez |
-| 07 | Pesos de TimesFM 3, opcional | 1,3 GB | licencia no comercial; la sección se omite si `timesfm` no está instalado |
+| 07 | Pesos de TimesFM 3, opcional | 1.3 GB | licencia no comercial; la sección se omite si `timesfm` no está instalado |
 | 12 | Fotos de inspección de álabes | ~80 MB | CC BY 4.0, con comprobación de hash |
 | 12 | Pesos de ResNet-18 de ImageNet | 45 MB | en caché de torchvision |
 
@@ -140,7 +140,7 @@ Todo el curso se ejecuta en local, en la CPU de un portátil normal. **No hay AP
 |---|---|
 | Llamadas a APIs de IA | ninguna (0 $) |
 | Cómputo para ejecutar los notebooks | tu propio equipo: entre 90 y 100 minutos para los doce de principio a fin en un portátil de 8 núcleos (unos 35 en cada uno de los notebooks 07 y 12 la primera vez); lo mismo para la edición en inglés |
-| Disco | unos 10 MB de notebooks por idioma; los pesos opcionales de TimesFM (1,3 GB), las fotos del proyecto final (~80 MB) y los pesos de ResNet-18 (45 MB) se guardan una vez en `~/.cache` |
+| Disco | unos 10 MB de notebooks por idioma; los pesos opcionales de TimesFM (1.3 GB), las fotos del proyecto final (~80 MB) y los pesos de ResNet-18 (45 MB) se guardan una vez en `~/.cache` |
 
 Como dato aparte sobre cómo se produjo el curso, no algo que necesites: los autores ejecutaron los notebooks más pesados (y las ediciones en español) en una instancia efímera de 32 vCPU en la nube que se apagaba sola al quedar inactiva, para ahorrar espera. Costó del orden de unos pocos dólares por curso (una instancia de ese tamaño cuesta alrededor de 2 $ por hora), una estimación aproximada y no una factura. Puedes reproducir todos los resultados en un portátil, solo que con más lentitud.
 

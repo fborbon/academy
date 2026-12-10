@@ -63,7 +63,7 @@ Each notebook ends with key takeaways and exercises. The notebooks are saved **w
     (baselines, transfer learning, cross-validation, ensembling, thresholds, Grad-CAM)
 ```
 
-Dependencies are lighter than the numbering suggests. Module 04 needs only 01 to 03, module 07 needs 03, 06 and 09 (the patch Transformer), module 11 needs 03 and 05, and the capstone mainly uses 03, 05 and 11, so it is best taken last. Module 09 builds on the attention of 08.
+Dependencies are lighter than the numbering suggests. Module 04 needs only 01 to 03, module 07 needs 03 and 06, and also **09 as a prerequisite** (its patch Transformer uses the attention and encoder block built in 09, so take 09 before 07 or skip the patch Transformer rows of 07 on a first pass), module 11 needs 03 and 05, and the capstone mainly uses 03, 05 and 11, so it is best taken last. Module 09 builds on the attention of 08.
 
 ## Data flow
 

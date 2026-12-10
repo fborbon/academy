@@ -69,7 +69,7 @@ Cada notebook acaba con ideas clave y ejercicios, y está guardado **con sus res
  13 IA centrada en los datos
 ```
 
-Las partes son casi independientes: tras el curso previo puedes hacer la 2, la 3 o la 4 en cualquier orden. Dentro de una parte, sigue el orden. El módulo 06 supone el 04 y el 05, el 12 supone el 10 y el 11, y el 16 remite a los módulos 08, 09 y 11.
+Las partes son casi independientes: tras el curso previo puedes hacer la 2, la 3 o la 4 en cualquier orden. Dentro de una parte, sigue el orden. El módulo 06 supone el 04 y el 05, el 12 supone el 10 y el 11, y el 16 remite a los módulos 02, 04, 08, 09, 10, 11 y 13.
 
 ## Flujo de datos
 
